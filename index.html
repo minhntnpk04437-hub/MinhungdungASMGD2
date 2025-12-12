@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Ẩm Thực - Khám Phá Hương Vị Mới</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Tailwind cho font Inter và màu sắc -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f8f9; /* Màu nền nhẹ */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-red-600 tracking-tight">
+                Góc Bếp Việt
+            </h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#monan" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-300 rounded-md p-2">Món Ăn</a>
+                <a href="#kynang" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-300 rounded-md p-2">Kỹ Năng</a>
+                <a href="#trangtri" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-300 rounded-md p-2">Trang Trí</a>
+            </nav>
+            <button class="md:hidden text-gray-700 hover:text-red-600 p-2 rounded-md transition duration-300">
+                <!-- Icon menu (sử dụng SVG từ Lucide) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-gray-900 text-white pt-20 pb-20 sm:pt-24 sm:pb-24 overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+                <!-- Hình nền (đại diện cho ẩm thực) -->
+                <img src="https://placehold.co/1920x600/1e293b/ffffff?text=Nghệ Thuật Nấu Nướng" alt="Nghệ thuật nấu nướng" class="w-full h-full object-cover">
+            </div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <h2 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                    Nâng Tầm Bữa Ăn Thường Ngày
+                </h2>
+                <p class="text-xl sm:text-2xl mb-8 font-light max-w-3xl mx-auto">
+                    Khám phá những công thức tuyệt vời, thành thạo các kỹ năng cơ bản và học cách trang trí món ăn như đầu bếp chuyên nghiệp.
+                </p>
+                <a href="#monan" class="inline-block bg-red-600 hover:bg-red-700 text-white text-lg font-semibold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition duration-300">
+                    Bắt Đầu Nấu Nướng Ngay!
+                </a>
+            </div>
+        </section>
+
+        <!-- Món Ăn (Recipes) Section -->
+        <section id="monan" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h3 class="text-base font-semibold text-red-600 uppercase tracking-wide">Công Thức Đỉnh Cao</h3>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">
+                        Món Ăn Nổi Bật Tuần Này
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Món 1: Phở Bò Truyền Thống -->
+                    <div class="bg-gray-50 rounded-xl shadow-xl overflow-hidden transform hover:shadow-2xl transition duration-300">
+                        <img src="https://placehold.co/600x400/030712/ffffff?text=Phở Bò" alt="Phở Bò Truyền Thống" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Phở Bò Truyền Thống</h4>
+                            <p class="text-gray-600 mb-4 text-sm">Bí quyết hầm xương để có nước lèo trong vắt, đậm đà hương vị hồi, quế.</p>
+                            <a href="#" class="text-red-600 hover:text-red-800 font-semibold flex items-center">
+                                Xem Công Thức
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Món 2: Gỏi Cuốn Tôm Thịt -->
+                    <div class="bg-gray-50 rounded-xl shadow-xl overflow-hidden transform hover:shadow-2xl transition duration-300">
+                        <img src="https://placehold.co/600x400/030712/ffffff?text=Gỏi Cuốn" alt="Gỏi Cuốn Tôm Thịt" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Gỏi Cuốn Tôm Thịt</h4>
+                            <p class="text-gray-600 mb-4 text-sm">Món khai vị thanh mát, đơn giản với rau, bún, tôm, thịt và nước chấm đặc biệt.</p>
+                            <a href="#" class="text-red-600 hover:text-red-800 font-semibold flex items-center">
+                                Xem Công Thức
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Món 3: Bánh Mì Chảo -->
+                    <div class="bg-gray-50 rounded-xl shadow-xl overflow-hidden transform hover:shadow-2xl transition duration-300">
+                        <img src="https://placehold.co/600x400/030712/ffffff?text=Bánh Mì" alt="Bánh Mì Chảo" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">Bánh Mì Chảo</h4>
+                            <p class="text-gray-600 mb-4 text-sm">Sự kết hợp hoàn hảo của trứng ốp la, pate, xúc xích nóng hổi trong chiếc chảo nhỏ.</p>
+                            <a href="#" class="text-red-600 hover:text-red-800 font-semibold flex items-center">
+                                Xem Công Thức
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kỹ Năng (Skills) Section -->
+        <section id="kynang" class="py-16 sm:py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h3 class="text-base font-semibold text-red-600 uppercase tracking-wide">Làm Chủ Nhà Bếp</h3>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">
+                        Kỹ Năng Nấu Nướng Thiết Yếu
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Kỹ Năng 1: Cắt Thái Cơ Bản -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-600">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <!-- Icon dao (sử dụng SVG từ Lucide) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chef-hat text-red-600"><path d="M12 2a4 4 0 0 0-4 4v11a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a4 4 0 0 0-4-4Z"/><path d="M10 20v2"/><path d="M14 20v2"/><path d="M10 18h4"/><path d="M10 6h4"/></svg>
+                            <h4 class="text-xl font-bold">Cắt Thái Cơ Bản</h4>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                            <li>Học cách cầm dao an toàn và chuyên nghiệp.</li>
+                            <li>Kỹ thuật thái hạt lựu, thái sợi, thái lát.</li>
+                            <li>Tăng tốc độ sơ chế nguyên liệu.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Kỹ Năng 2: Ướp Gia Vị Hoàn Hảo -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-600">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <!-- Icon gia vị (sử dụng SVG từ Lucide) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-salt-shaker text-red-600"><path d="M14 2c.8 0 1.6.2 2.3.6L20 4"/><path d="M10 2c-.8 0-1.6.2-2.3.6L4 4"/><path d="M7 22h10"/><path d="M12 22a2 2 0 0 0 2-2v-4.3a1 1 0 0 0-.3-.7l-1.4-1.4a1 1 0 0 0-1.4 0l-1.4 1.4a1 1 0 0 0-.3.7V20a2 2 0 0 0 2 2Z"/><path d="M12 10a4 4 0 0 0-4-4H4a2 2 0 0 0-2 2v2c0 2.7 1.3 4.2 2.7 5.1"/><path d="M12 10a4 4 0 0 1 4-4h4a2 2 0 0 1 2 2v2c0 2.7-1.3 4.2-2.7 5.1"/></svg>
+                            <h4 class="text-xl font-bold">Ướp Gia Vị Hoàn Hảo</h4>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                            <li>Nguyên tắc cân bằng giữa mặn, ngọt, chua, cay.</li>
+                            <li>Tạo ra các hỗn hợp gia vị (marinades) độc đáo.</li>
+                            <li>Thời gian ướp lý tưởng cho từng loại thịt.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kỹ Năng 3: Kiểm Soát Nhiệt Độ -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-600">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <!-- Icon lửa (sử dụng SVG từ Lucide) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flame text-red-600"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.3-.9-2-2-3-.5.5-1.5 1.5-2 2-2 0-3 1-3 2 0 1.5 1 2 3 2ZM22 17c0 3-2 3-2 3s-2-1.5-2-3c0-2 1-3 2-3s2 1 2 3Z"/><path d="M22 17s-2 3-2 3-2-1.5-2-3c0-2 1-3 2-3s2 1 2 3Z"/><path d="M12 15s-2 3-2 3-2-1.5-2-3c0-2 1-3 2-3s2 1 2 3Z"/><path d="M12 15s2 3 2 3 2-1.5 2-3c0-2-1-3-2-3s-2 1-2 3Z"/></svg>
+                            <h4 class="text-xl font-bold">Kiểm Soát Nhiệt Độ</h4>
+                        </div>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm">
+                            <li>Nhận biết khi nào chảo đủ nóng để xào/rán.</li>
+                            <li>Kỹ thuật luộc và hấp giữ được vitamin.</li>
+                            <li>Sử dụng nhiệt kế để nướng thịt hoàn hảo (vd: medium rare).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Trang Trí (Decoration) Section -->
+        <section id="trangtri" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h3 class="text-base font-semibold text-red-600 uppercase tracking-wide">Ấn Tượng Thị Giác</h3>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">
+                        Nghệ Thuật Trang Trí Món Ăn
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Tip 1: Dùng Rau Thơm Tươi -->
+                    <div class="bg-gray-50 rounded-lg p-5 shadow-lg flex flex-col items-center text-center hover:bg-red-50 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-leaf text-red-600 mb-3"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.3 2.5 17.5 7.5 19 10c.8 1.5 1 2 1 3a6 6 0 0 1-6 6h-2Z"/><path d="M11 14c0 3.8-2.1 4-4 4"/></svg>
+                        <h4 class="text-lg font-bold mb-2">Rau Thơm Tươi</h4>
+                        <p class="text-sm text-gray-600">Sử dụng lá bạc hà, ngò rí, húng quế để tạo màu sắc và hương thơm tự nhiên. Đặt chúng vào phút cuối.</p>
+                    </div>
+
+                    <!-- Tip 2: Sốt Nghệ Thuật -->
+                    <div class="bg-gray-50 rounded-lg p-5 shadow-lg flex flex-col items-center text-center hover:bg-red-50 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette text-red-600 mb-3"><path d="M12 2a4 4 0 0 0-4 4v11a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a4 4 0 0 0-4-4Z"/><path d="M10 20v2"/><path d="M14 20v2"/><path d="M10 18h4"/><path d="M10 6h4"/></svg>
+                        <h4 class="text-lg font-bold mb-2">Sốt Nghệ Thuật</h4>
+                        <p class="text-sm text-gray-600">Dùng chai bóp hoặc thìa để tạo các đường nét, chấm phá hoặc lớp nền tương phản cho món ăn.</p>
+                    </div>
+
+                    <!-- Tip 3: Quy Tắc Số Lẻ -->
+                    <div class="bg-gray-50 rounded-lg p-5 shadow-lg flex flex-col items-center text-center hover:bg-red-50 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot text-red-600 mb-3"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="1"/></svg>
+                        <h4 class="text-lg font-bold mb-2">Quy Tắc Số Lẻ</h4>
+                        <p class="text-sm text-gray-600">Sắp xếp các thành phần chính (như tôm, thịt) theo số lẻ (3, 5, 7) để tạo sự cân bằng tự nhiên và hấp dẫn hơn.</p>
+                    </div>
+
+                    <!-- Tip 4: Chiều Cao và Kết Cấu -->
+                    <div class="bg-gray-50 rounded-lg p-5 shadow-lg flex flex-col items-center text-center hover:bg-red-50 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers-3 text-red-600 mb-3"><path d="M12 11h.01"/><path d="M12 18h.01"/><path d="M12 4h.01"/><path d="M12 2v20"/><path d="M2 12h20"/></svg>
+                        <h4 class="text-lg font-bold mb-2">Chiều Cao & Kết Cấu</h4>
+                        <p class="text-sm text-gray-600">Xây dựng món ăn theo chiều cao (như tháp) và kết hợp các kết cấu (giòn, mềm, xốp) để tăng sự thú vị.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-red-700 py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-2xl sm:text-3xl font-bold text-white mb-4">
+                    Tham Gia Cộng Đồng Nấu Nướng Của Chúng Tôi!
+                </h3>
+                <p class="text-white opacity-90 mb-6 max-w-2xl mx-auto">
+                    Đăng ký nhận bản tin để không bỏ lỡ các công thức, mẹo vặt và khóa học nấu ăn mới nhất.
+                </p>
+                <form class="flex justify-center flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <input type="email" placeholder="Nhập email của bạn" class="w-full sm:w-80 p-3 rounded-lg border border-white focus:ring-red-300 focus:border-red-300 text-gray-800" required>
+                    <button type="submit" class="bg-white text-red-700 font-bold py-3 px-6 rounded-lg shadow-md hover:bg-gray-100 transition duration-300">
+                        Đăng Ký Ngay
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm mb-2">&copy; 2025 Góc Bếp Việt. Bản quyền thuộc về Creative Cooking.</p>
+            <div class="flex justify-center space-x-4 text-xs">
+                <a href="#" class="hover:text-red-400">Điều khoản dịch vụ</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-red-400">Chính sách bảo mật</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-red-400">Liên hệ</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
